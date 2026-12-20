@@ -1,9 +1,3 @@
-"""FireGuard: L298N two-channel, four-wheel bench test.
-
-Remove ENA/ENB jumpers before connecting their GPIO signals.
-Use a separately rated motor supply and check the paired-motor stall current.
-Lift all wheels off the ground and keep the motor power disconnect accessible.
-"""
 from gpiozero import DigitalOutputDevice, PWMOutputDevice
 from contextlib import ExitStack
 from time import sleep
@@ -11,10 +5,9 @@ from time import sleep
 ENA, IN1, IN2 = 12, 17, 27
 ENB, IN3, IN4 = 13, 22, 23
 
-# Set a side to True if its wheels rotate backwards during the lifted test.
 LEFT_REVERSED = False
 RIGHT_REVERSED = False
-SPEED = 0.45       # 45% PWM
+SPEED = 0.45      
 TEST_SECONDS = 1
 
 with ExitStack() as stack:
