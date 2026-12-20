@@ -1,8 +1,7 @@
-"""FireGuard: relay control test. Disconnect pump and other contact loads."""
 from gpiozero import DigitalOutputDevice
 from time import sleep
 
-RELAY_PIN = 24  # GPIO24, physical pin 18
+RELAY_PIN = 24  
 
 print("Disconnect the pump and all COM/NO/NC loads before testing.")
 polarity = input("Verified control-interface polarity (low/high): ").strip().lower()
