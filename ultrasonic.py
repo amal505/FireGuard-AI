@@ -1,9 +1,8 @@
-"""FireGuard: HC-SR04 distance sensor bench test."""
 from gpiozero import DistanceSensor
 from time import sleep
 
-TRIG = 5   # GPIO5, physical pin 29
-ECHO = 6   # GPIO6, physical pin 31; use a voltage divider for 5 V ECHO
+TRIG = 5  
+ECHO = 6  
 
 try:
     with DistanceSensor(trigger=TRIG, echo=ECHO, max_distance=2) as sensor:
