@@ -1,11 +1,3 @@
-"""FireGuard AI Phase 2: camera-based fire detection.
-Reconstructed from the Phase 2 report appendix, not the original Pi file.
-HSV thresholds are provisional and require calibration. Vision only;
-not a validated fire alarm or autonomous actuator controller.
-On Raspberry Pi OS, install python3-picamera2, python3-opencv and python3-numpy.
-Run in a graphical desktop: python3 computer_vision.py. Press q to quit.
-"""
-
 import cv2
 import numpy as np
 from picamera2 import Picamera2
@@ -17,7 +9,6 @@ config = picam2.create_preview_configuration(
 picam2.configure(config)
 picam2.start()
 
-# Provisional thresholds – confirm against the actual Pi script.
 lower_fire = np.array([0, 120, 150])
 upper_fire = np.array([35, 255, 255])
 minimum_area = 500
