@@ -1,8 +1,7 @@
-"""FireGuard: servo nozzle-position test, without pump activation."""
 from gpiozero import AngularServo
 from time import sleep
 
-SERVO_PIN = 18  # GPIO18, physical pin 12
+SERVO_PIN = 18  
 
 print("Use a separate regulated servo supply and a common ground.")
 print("Disconnect the nozzle linkage if it may bind.")
